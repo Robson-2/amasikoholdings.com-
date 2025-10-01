@@ -1,0 +1,2182 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Amasiko Holdings - Skills Development & Training Excellence</title>
+    <meta name="description" content="100% Black female owned enterprise with 23+ years of excellence in skills development, recruitment, and business solutions across South Africa.">
+    <!-- Font Awesome for professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Base Styles */
+        :root {
+            --accent: #146C94;
+            --accent-hover: #0f5a7a;
+            --accent-light: #e8f4f8;
+            --muted: #666;
+            --bg: #fff;
+            --border: #eee;
+            --shadow: rgba(17, 24, 39, 0.08);
+            --shadow-hover: rgba(17, 24, 39, 0.15);
+            --gradient-primary: linear-gradient(135deg, #146C94 0%, #0f5a7a 100%);
+            --gradient-bg: linear-gradient(135deg, #f8fbfd 0%, #e8f4f8 100%);
+            --gradient-accent: linear-gradient(45deg, #146C94, #1e7ba8, #146C94);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background: var(--bg);
+            color: #111;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* Enhanced Animation Keyframes */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Added new advanced animations */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+            100% {
+                background-position: 200% 0;
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(20, 108, 148, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(20, 108, 148, 0.6);
+            }
+        }
+
+        @keyframes typewriter {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        @keyframes blink {
+            0%, 50% {
+                opacity: 1;
+            }
+            51%, 100% {
+                opacity: 0;
+            }
+        }
+
+        /* Enhanced Container & Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 80px 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Enhanced Header with Glass Morphism */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            z-index: 1000;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transform: translateY(0);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+        }
+
+        /* Updated logo to use image instead of text */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .logo img {
+            height: 50px;
+            /* Updated logo width to 300px and removed width: auto */
+            width: 300px;
+            transition: all 0.3s ease;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .logo:hover img {
+            transform: scale(1.05);
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            position: relative;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 8px 0;
+        }
+
+        .nav::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav:hover::after,
+        .nav.active::after {
+            width: 100%;
+        }
+
+        .nav:hover {
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        /* Enhanced Hero Section */
+        .hero {
+            background: var(--gradient-bg);
+            padding: 120px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Enhanced hero background with animated particles */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(20, 108, 148, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(20, 108, 148, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(20, 108, 148, 0.05) 0%, transparent 50%);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Enhanced hero title with typewriter effect */
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+            position: relative;
+        }
+
+        .hero h1::after {
+            content: '|';
+            color: var(--accent);
+            animation: blink 1s infinite;
+            margin-left: 5px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: var(--muted);
+            max-width: 600px;
+            margin: 0 auto 32px;
+            animation: fadeInUp 1s ease 0.5s both;
+        }
+
+        /* Enhanced CTA Button */
+        .cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            /* Using explicit colors instead of CSS variables to ensure proper contrast */
+            background: #146C94 !important;
+            background: linear-gradient(135deg, #146C94 0%, #0f5a7a 100%) !important;
+            color: #ffffff !important;
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Enhanced CTA with shimmer effect */
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .cta:hover::before {
+            left: 100%;
+        }
+
+        .cta:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(20, 108, 148, 0.4);
+            animation: glow 2s infinite;
+            /* Ensured hover state maintains proper contrast with explicit colors */
+            background: #0f5a7a !important;
+            color: #ffffff !important;
+        }
+
+        /* Enhanced Cards */
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Enhanced card hover effects */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(20, 108, 148, 0.02) 0%, rgba(20, 108, 148, 0.05) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card:hover::after {
+            opacity: 1;
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Enhanced Service Icons */
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Enhanced service icon animations */
+        .service-icon::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .service-icon i {
+            font-size: 32px;
+            color: white;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 2;
+            position: relative;
+        }
+
+        .card:hover .service-icon {
+            transform: scale(1.15) rotate(10deg);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .card:hover .service-icon::before {
+            transform: translateX(100%);
+        }
+
+        .card:hover .service-icon i {
+            animation: bounce 1s ease;
+        }
+
+        /* Enhanced Grid Layouts */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin: 48px 0;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        /* Enhanced Gallery with Slideshow */
+        .gallery-slideshow {
+            position: relative;
+            max-width: 800px;
+            margin: 48px auto;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+        }
+
+        .slideshow-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+        }
+
+        /* Enhanced slideshow with better transitions */
+        .slide {
+            display: none;
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .slide.active {
+            display: block;
+            animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .slide:hover img {
+            transform: scale(1.05);
+        }
+
+        .slide-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 32px;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .slide.active .slide-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Enhanced navigation buttons */
+        .slide-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.9);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .slide-nav:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.15);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .slide-nav i {
+            transition: transform 0.3s ease;
+        }
+
+        .slide-nav:hover i {
+            transform: scale(1.2);
+        }
+
+        .slide-indicators {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+        }
+
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .indicator.active {
+            background: white;
+            transform: scale(1.2);
+        }
+
+        /* Enhanced Stats with animated counters */
+        .stat-card {
+            text-align: center;
+            background: var(--gradient-bg);
+            border: 2px solid var(--accent-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(20, 108, 148, 0.1), transparent);
+            transition: left 0.8s ease;
+        }
+
+        .stat-card:hover::before {
+            left: 100%;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover .stat-number {
+            transform: scale(1.1);
+            text-shadow: 0 0 20px rgba(20, 108, 148, 0.3);
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        /* Mission & Vision Styles */
+        .mission-vision {
+            background: var(--gradient-bg);
+            padding: 80px 0;
+        }
+
+        .mission-vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 48px;
+            margin-top: 48px;
+        }
+
+        .mission-card, .vision-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: var(--shadow-hover);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mission-card::before, .vision-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gradient-primary);
+        }
+
+        .mission-card h3, .vision-card h3 {
+            color: var(--accent);
+            font-size: 28px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .mission-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .mission-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            padding-left: 32px;
+        }
+
+        .mission-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .mission-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Vacancies Section */
+        .vacancies-empty {
+            text-align: center;
+            padding: 60px 40px;
+            background: var(--gradient-bg);
+            border-radius: 16px;
+            margin-top: 48px;
+        }
+
+        .vacancies-empty i {
+            font-size: 64px;
+            color: var(--accent);
+            margin-bottom: 24px;
+            opacity: 0.7;
+        }
+
+        /* Enhanced Training Programs */
+        .training-categories {
+            margin-top: 48px;
+        }
+
+        .category-header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 20px 32px;
+            border-radius: 12px 12px 0 0;
+            margin-top: 32px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .category-header:hover {
+            transform: translateX(8px);
+        }
+
+        .category-content {
+            background: white;
+            border: 2px solid var(--accent-light);
+            border-top: none;
+            border-radius: 0 0 12px 12px;
+            padding: 32px;
+            display: none;
+        }
+
+        .category-content.active {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .program-card {
+            background: var(--gradient-bg);
+            border-radius: 12px;
+            padding: 24px;
+            border-left: 4px solid var(--accent);
+            transition: all 0.3s ease;
+        }
+
+        .program-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .program-title {
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .program-details {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .program-tag {
+            background: var(--accent);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Accreditations */
+        .accreditations {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            margin-top: 48px;
+            box-shadow: var(--shadow);
+        }
+
+        .accreditations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .accreditation-item {
+            text-align: center;
+            padding: 24px;
+            background: var(--gradient-bg);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .accreditation-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .accreditation-item i {
+            font-size: 32px;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        /* Enhanced Contact Form */
+       /* Contact Form Styles */
+#contactForm {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#contactForm input,
+#contactForm select,
+#contactForm textarea,
+#contactForm button {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+#contactForm input:focus,
+#contactForm select:focus,
+#contactForm textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+#contactForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#contactForm button {
+  background: linear-gradient(135deg, #4a90e2, #357ab8);
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+#contactForm button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #357ab8, #2b5f8a);
+}
+
+#contactForm button:active {
+  transform: scale(0.98);
+}
+
+#formResponse {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Headline styling */
+h3 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+h3::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: #4a90e2;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+
+  
+       
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 48px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 20px;
+            padding: 24px;
+            background: var(--gradient-bg);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon i {
+            font-size: 24px;
+            color: white;
+        }
+
+        /* Enhanced form animations */
+        .form-group {
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            background: white;
+            position: relative;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(20, 108, 148, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .form-group.focused label {
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        /* Enhanced loading spinner */
+        .loading-spinner {
+            width: 20px;
+            height: 20px;
+            border: 2px solid transparent;
+            border-top: 2px solid white;
+            border-radius: 50%;
+            animation: rotate 1s linear infinite;
+            display: none;
+        }
+
+        .cta.loading {
+            pointer-events: none;
+            opacity: 0.8;
+        }
+
+        .cta.loading .loading-spinner {
+            display: block;
+        }
+
+        .cta.loading .button-text {
+            display: none;
+        }
+
+        /* Form Messages */
+        .form-message {
+            margin-top: 16px;
+            padding: 12px;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .form-message.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+
+        .form-message.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+
+        /* Enhanced scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 15px 40px rgba(20, 108, 148, 0.4);
+        }
+
+        /* Enhanced Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 80px;
+        }
+
+        /* Animation Classes */
+        .animate-fade-up {
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        .animate-slide-left {
+            animation: slideInLeft 1s ease forwards;
+        }
+
+        .animate-slide-right {
+            animation: slideInRight 1s ease forwards;
+        }
+
+        .animate-bounce {
+            animation: bounce 2s infinite;
+        }
+
+        /* Enhanced responsive design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .mission-vision-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card:hover {
+                transform: translateY(-8px) scale(1.01);
+            }
+
+            .logo img {
+                height: 60px;
+                /* Updated mobile logo width to maintain aspect ratio */
+                width: 240px;
+            }
+        }
+
+        /* Added mobile menu for better navigation */
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--accent);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(15px);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+                transform: translateY(-20px);
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav {
+                padding: 12px 0;
+                text-align: center;
+                border-bottom: 1px solid var(--border);
+            }
+            
+            .nav:last-child {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <!-- Fixed logo image path and filename -->
+                <a class="logo" href="#home">
+                    <!-- Removed inline width attribute to use CSS styling -->
+                    <img src="images/amasiko-holdings-logo.jpeg" alt="Amasiko Holdings Logo">
+                </a>
+                <div class="nav-links" id="navLinks">
+                    <a class="nav" href="#home">Home</a>
+                    <a class="nav" href="#about">About</a>
+                    <a class="nav" href="#mission-vision">Mission & Vision</a>
+                    <a class="nav" href="#services">Services</a>
+                    <a class="nav" href="#training">Training</a>
+                    <a class="nav" href="#vacancies">Vacancies</a>
+                    <a class="nav" href="#gallery">Gallery</a>
+                    <a class="nav" href="#contact">Contact</a>
+                </div>
+                <!-- Added mobile menu toggle -->
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section visible">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="animate-fade-up">Empowering Excellence Through Skills Development</h1>
+                    <p class="animate-fade-up">Your trusted 100% Black female owned enterprise delivering high quality training, recruitment, and development solutions across South Africa.</p>
+                    <a class="cta animate-bounce" href="#contact">
+                        <i class="fas fa-rocket"></i>
+                        Get Started Today
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added Mission & Vision Section -->
+        <section id="mission-vision" class="mission-vision section">
+            <div class="container">
+                <h2>Our Mission & Vision</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Driving excellence through our commitment to quality service and transformational partnerships.</p>
+                
+                <div class="mission-vision-grid">
+                    <div class="vision-card">
+                        <h3>
+                            <i class="fas fa-eye"></i>
+                            Our Vision
+                        </h3>
+                        <p>To provide our clients with the best quality and suitable service for their specific business environment and their organisational culture. To be one of the best leading versatile service provider in recruitment, skills development & training and media advertising.</p>
+                    </div>
+                    
+                    <div class="mission-card">
+                        <h3>
+                            <i class="fas fa-bullseye"></i>
+                            Our Mission
+                        </h3>
+                        <ul class="mission-list">
+                            <li>To provide solutions that enhances human capital capabilities, sound relationships and profits.</li>
+                            <li>Enter into mutually beneficial partnerships with clients.</li>
+                            <li>Be a preferred service provider in all areas of operation.</li>
+                            <li>Become one of the leading black owned service provider in offering the best service by pursuing business through innovation and technology.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <!-- Updated heading from "Amasiko Group" to "Amasiko Holdings" -->
+                <h2>About Amasiko Holdings</h2>
+                <p style="text-align: center; font-size: 20px; max-width: 800px; margin: 0 auto 48px;">A 100% Black female owned enterprise with over 23 years of excellence in skills development, recruitment, and business solutions.</p>
+                
+                <div class="stats-grid">
+                    <div class="card stat-card">
+                        <span class="stat-number" data-count="23">0</span>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="card stat-card">
+                        <span class="stat-number" data-count="1500">0</span>
+                        <div class="stat-label">Delegates Trained</div>
+                    </div>
+                    <div class="card stat-card">
+                        <span class="stat-number" data-count="30">0</span>
+                        <div class="stat-label">Live Qualifications</div>
+                    </div>
+                    <div class="card stat-card">
+                        <span class="stat-number" data-count="85">0</span>
+                        <div class="stat-label">Cross-skilling Courses</div>
+                    </div>
+                </div>
+
+                <div style="max-width: 800px; margin: 48px auto; text-align: center;">
+                    <!-- Updated company name from "Amasiko Group" to "Amasiko Holdings" -->
+                    <p>Amasiko Holdings has been at the forefront of human capital development and business solutions for over two decades. As a proudly South African, 100% Black female owned enterprise, we have consistently delivered high-quality services that drive transformation and excellence.</p>
+                    <p>Our commitment to empowering individuals and organizations through skills development, strategic recruitment, and innovative business solutions has made us a trusted partner across various industries.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2>Our Services</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Comprehensive solutions designed to enhance human capital capabilities and drive organizational success.</p>
+                
+                <div class="services-grid">
+                    <div class="card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Skills Development</h3>
+                        <p>Comprehensive skills development programs designed to enhance capabilities and drive career growth.</p>
+                        <ul style="color: var(--muted); margin-top: 16px;">
+                            <li>Technical skills training</li>
+                            <li>Leadership development</li>
+                            <li>Professional certifications</li>
+                            <li>Custom training programs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Recruitment Services</h3>
+                        <p>Executive talent acquisition and recruitment services to help organizations find the right talent.</p>
+                        <ul style="color: var(--muted); margin-top: 16px;">
+                            <li>Executive search</li>
+                            <li>Talent acquisition</li>
+                            <li>Skills assessment</li>
+                            <li>Candidate screening</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="service-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3>Construction Services</h3>
+                        <p>Professional construction and project management services with a focus on safety and quality.</p>
+                        <ul style="color: var(--muted); margin-top: 16px;">
+                            <li>Project management</li>
+                            <li>Safety training</li>
+                            <li>Quality assurance</li>
+                            <li>Compliance consulting</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Media & Branding</h3>
+                        <p>Creative media solutions and branding services to enhance your organization's visibility and impact.</p>
+                        <ul style="color: var(--muted); margin-top: 16px;">
+                            <li>Brand development</li>
+                            <li>Digital marketing</li>
+                            <li>Content creation</li>
+                            <li>Media production</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Training Section with detailed programs and categories -->
+        <section id="training" class="section">
+            <div class="container">
+                <h2>Training Programs</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Accredited skills development and training programs designed to enhance capabilities and drive career growth.</p>
+                
+                <div class="training-categories">
+                    <div class="category-header" onclick="toggleCategory('leadership')">
+                        <i class="fas fa-crown"></i>
+                        <h3>Leadership Development</h3>
+                        <i class="fas fa-chevron-down" style="margin-left: auto;"></i>
+                    </div>
+                    <div class="category-content" id="leadership">
+                        <p>Comprehensive leadership training programs for emerging and established leaders.</p>
+                        <div class="programs-grid">
+                            <div class="program-card">
+                                <div class="program-title">Executive Leadership Programme</div>
+                                <p>Advanced leadership skills for senior executives</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 7</span>
+                                    <span class="program-tag">12 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Team Leadership Skills</div>
+                                <p>Essential skills for effective team management</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 5</span>
+                                    <span class="program-tag">8 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Strategic Management</div>
+                                <p>Strategic planning and organizational leadership</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 8</span>
+                                    <span class="program-tag">16 Weeks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-header" onclick="toggleCategory('technical')">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Technical Skills Training</h3>
+                        <i class="fas fa-chevron-down" style="margin-left: auto;"></i>
+                    </div>
+                    <div class="category-content" id="technical">
+                        <p>Industry-specific technical training programs to enhance professional capabilities.</p>
+                        <div class="programs-grid">
+                            <div class="program-card">
+                                <div class="program-title">Project Management</div>
+                                <p>Comprehensive project management methodologies</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 6</span>
+                                    <span class="program-tag">10 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Quality Management Systems</div>
+                                <p>ISO standards and quality assurance</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 5</span>
+                                    <span class="program-tag">6 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Digital Literacy</div>
+                                <p>Essential computer and digital skills</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 3</span>
+                                    <span class="program-tag">4 Weeks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-header" onclick="toggleCategory('safety')">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Safety & Compliance</h3>
+                        <i class="fas fa-chevron-down" style="margin-left: auto;"></i>
+                    </div>
+                    <div class="category-content" id="safety">
+                        <p>Occupational health and safety training programs for various industries.</p>
+                        <div class="programs-grid">
+                            <div class="program-card">
+                                <div class="program-title">Occupational Health & Safety</div>
+                                <p>Comprehensive workplace safety management</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 5</span>
+                                    <span class="program-tag">8 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Fire Safety Management</div>
+                                <p>Fire prevention and emergency response</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 4</span>
+                                    <span class="program-tag">5 Weeks</span>
+                                </div>
+                            </div>
+                            <div class="program-card">
+                                <div class="program-title">Construction Safety</div>
+                                <p>Specialized safety for construction industry</p>
+                                <div class="program-details">
+                                    <span class="program-tag">NQF 4</span>
+                                    <span class="program-tag">6 Weeks</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Added comprehensive training programs overview -->
+                <div class="card" style="margin-top: 48px;">
+                    <h3><i class="fas fa-certificate"></i> Our Training Portfolio</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 24px;">
+                        <div>
+                            <h4><i class="fas fa-graduation-cap"></i> Qualifications</h4>
+                            <p><strong>30+ Full Qualifications</strong> - Learnership programmes across various industries</p>
+                        </div>
+                        <div>
+                            <h4><i class="fas fa-book"></i> Short Courses</h4>
+                            <p><strong>85+ Short Courses</strong> - Skills development and cross-skilling programs</p>
+                        </div>
+                        <div>
+                            <h4><i class="fas fa-shield-alt"></i> Health & Safety</h4>
+                            <p><strong>Comprehensive Safety Courses</strong> - Industry-specific safety training</p>
+                        </div>
+                        <div>
+                            <h4><i class="fas fa-chalkboard-teacher"></i> Training Development</h4>
+                            <p><strong>Facilitator, Assessor & Moderator</strong> - Training development programs</p>
+                        </div>
+                        <div>
+                            <h4><i class="fas fa-child"></i> Early Childhood</h4>
+                            <p><strong>ECD Training</strong> - Early Childhood Development programs</p>
+                        </div>
+                        <div>
+                            <h4><i class="fas fa-users-cog"></i> Skills Development</h4>
+                            <p><strong>SDF Programmes</strong> - Skills Development Facilitator training</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Added accreditations section -->
+                <div class="accreditations">
+                    <h3><i class="fas fa-award"></i> Our Accreditations & Partnerships</h3>
+                    <p>We are proud to be accredited and recognized by leading industry bodies and SETAs.</p>
+                    <div class="accreditations-grid">
+                        <div class="accreditation-item">
+                            <i class="fas fa-certificate"></i>
+                            <h4>SETA Accredited</h4>
+                            <p>Multiple SETA accreditations for quality training delivery</p>
+                        </div>
+                        <div class="accreditation-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>QCTO Registered</h4>
+                            <p>Quality Council for Trades & Occupations registration</p>
+                        </div>
+                        <div class="accreditation-item">
+                            <i class="fas fa-star"></i>
+                            <h4>Level 1 B-BBEE</h4>
+                            <p>Broad-Based Black Economic Empowerment certified</p>
+                        </div>
+                        <div class="accreditation-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Industry Partners</h4>
+                            <p>Strategic partnerships with leading organizations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added Vacancies Section -->
+        <section id="vacancies" class="section">
+            <div class="container">
+                <h2>Current Vacancies</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Join our dynamic team and be part of South Africa's leading skills development organization.</p>
+                
+                <div class="vacancies-empty">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>No Current Vacancies</h3>
+                    <p>We don't have any open positions at the moment, but we're always looking for talented individuals to join our team. Please check back regularly or send us your CV for future opportunities.</p>
+                    <a href="#contact" class="cta" style="margin-top: 24px;">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Your CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Gallery Section with slideshow -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2>Our Work in Action</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">See our training programs, construction projects, and professional services in action.</p>
+                
+                <!-- Featured Slideshow -->
+                <div class="gallery-slideshow">
+                    <div class="slideshow-container">
+                        <div class="slide active">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=400&fit=crop" alt="Professional training session with diverse participants">
+                            <div class="slide-overlay">
+                                <h3>Professional Training Sessions</h3>
+                                <p>Empowering professionals through comprehensive skills development programs</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=400&fit=crop" alt="Modern office construction project">
+                            <div class="slide-overlay">
+                                <h3>Construction Excellence</h3>
+                                <p>Delivering quality construction projects with safety and precision</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=400&fit=crop" alt="Business meeting with professionals">
+                            <div class="slide-overlay">
+                                <h3>Strategic Partnerships</h3>
+                                <p>Building lasting relationships through professional recruitment services</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=400&fit=crop" alt="Creative workspace">
+                            <div class="slide-overlay">
+                                <h3>Creative Solutions</h3>
+                                <p>Innovative media and branding services for modern businesses</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="slide-nav prev" onclick="changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slide-nav next" onclick="changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="slide-indicators">
+                        <span class="indicator active" onclick="currentSlide(1)"></span>
+                        <span class="indicator" onclick="currentSlide(2)"></span>
+                        <span class="indicator" onclick="currentSlide(3)"></span>
+                        <span class="indicator" onclick="currentSlide(4)"></span>
+                    </div>
+                </div>
+                
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <div class="card gallery-item">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop" alt="Construction safety management training">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white; padding: 20px; opacity: 0; transition: opacity 0.3s ease;">
+                            <h4>Safety Training</h4>
+                            <p>Comprehensive safety management programs</p>
+                        </div>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Leadership development workshop">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white; padding: 20px; opacity: 0; transition: opacity 0.3s ease;">
+                            <h4>Leadership Development</h4>
+                            <p>Building tomorrow's leaders today</p>
+                        </div>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop" alt="Technical skills training">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white; padding: 20px; opacity: 0; transition: opacity 0.3s ease;">
+                            <h4>Technical Training</h4>
+                            <p>Advanced technical skills development</p>
+                        </div>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&h=300&fit=crop" alt="Team collaboration workshop">
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white; padding: 20px; opacity: 0; transition: opacity 0.3s ease;">
+                            <h4>Team Building</h4>
+                            <p>Collaborative excellence programs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto;">Ready to enhance your organization's capabilities? Get in touch with our expert team today.</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Johannesburg Office</h3>
+                                <p>Howard House, Office No. 206, 2nd Floor<br>
+                                23 Loveday Street, Marshalltown<br>
+                                Johannesburg, 2107</p>
+                                <p><strong><i class="fas fa-phone"></i> +27 11 492 1264</strong></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Durban Office</h3>
+                                <p>Commercial City Building, Office No. 1138<br>
+                                45 Dr AB Xuma Street<br>
+                                Durban, 4001</p>
+                                <p><strong><i class="fas fa-phone"></i> +27 31 301 1408</strong></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3>Email & Online</h3>
+                                <p><strong>admin@amasikoholdings.com</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                      <section id="contact">
+    <h3>Contact Us</h3>
+    <form id="contactForm" method="POST" enctype="multipart/form-data">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <input type="file" name="attachment">
+    <button type="submit">SEND MESSAGE</button>
+</form>
+
+<!-- Success and Error messages -->
+<div id="successMsg" style="display:none; color:green; margin-top:10px;">
+    ✅ Thank you! Your message has been sent successfully. We will get back to you within 24 hours.
+</div>
+<div id="errorMsg" style="display:none; color:red; margin-top:10px;">
+    ❌ Something went wrong. Please try again later.
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    fetch("backend/save_message.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === "success") {
+            document.getElementById("successMsg").style.display = "block";
+            document.getElementById("errorMsg").style.display = "none";
+            document.getElementById("contactForm").reset(); // clear form
+        } else {
+            document.getElementById("successMsg").style.display = "none";
+            document.getElementById("errorMsg").style.display = "block";
+            document.getElementById("errorMsg").innerText = "❌ " + data.message;
+        }
+    })
+    .catch(error => {
+        document.getElementById("successMsg").style.display = "none";
+        document.getElementById("errorMsg").style.display = "block";
+        document.getElementById("errorMsg").innerText = "❌ Something went wrong: " + error;
+    });
+});
+</script>
+
+   
+  </section>
+                   
+                                </div>
+                            
+                            
+                           
+                            
+                            
+                                </span>
+                            </button>
+                            <div id="contactMsg" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Amasiko Holdings. All rights reserved. | Level 1 B-BBEE Enterprise</p>
+        </div>
+    </footer>
+
+    <a href="#home" class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script>
+        document.querySelectorAll('a.nav, .scroll-top').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                if (targetSection) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = targetSection.offsetTop - headerHeight;
+                    
+                    // Enhanced smooth scroll with custom easing
+                    const startPosition = window.pageYOffset;
+                    const distance = targetPosition - startPosition;
+                    const duration = 1000;
+                    let start = null;
+                    
+                    function animation(currentTime) {
+                        if (start === null) start = currentTime;
+                        const timeElapsed = currentTime - start;
+                        const run = easeInOutCubic(timeElapsed, startPosition, distance, duration);
+                        window.scrollTo(0, run);
+                        if (timeElapsed < duration) requestAnimationFrame(animation);
+                    }
+                    
+                    function easeInOutCubic(t, b, c, d) {
+                        t /= d/2;
+                        if (t < 1) return c/2*t*t*t + b;
+                        t -= 2;
+                        return c/2*(t*t*t + 2) + b;
+                    }
+                    
+                    requestAnimationFrame(animation);
+                }
+            });
+        });
+
+        let ticking = false;
+        let lastScrollTop = 0;
+        
+        function updateScrollEffects() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const header = document.getElementById('header');
+            const scrollTopBtn = document.getElementById('scrollTop');
+            
+            // Header scroll effects with parallax
+            if (scrollTop > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            // Show/hide scroll to top button with animation
+            if (scrollTop > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+            
+            // Parallax effect for hero section
+            const hero = document.querySelector('.hero');
+            if (hero && scrollTop < hero.offsetHeight) {
+                hero.style.transform = `translateY(${scrollTop * 0.3}px)`;
+            }
+            
+            lastScrollTop = scrollTop;
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                requestAnimationFrame(updateScrollEffects);
+                ticking = true;
+            }
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    // Stagger animation for multiple elements
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                        
+                        // Trigger counter animation for stats
+                        if (entry.target.id === 'about') {
+                            setTimeout(() => animateCounters(), 300);
+                        }
+                        
+                        // Animate cards within sections
+                        const cards = entry.target.querySelectorAll('.card');
+                        cards.forEach((card, cardIndex) => {
+                            setTimeout(() => {
+                                card.style.animation = `fadeInUp 0.6s ease ${cardIndex * 0.1}s both`;
+                            }, cardIndex * 100);
+                        });
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('.section').forEach(section => {
+            observer.observe(section);
+        });
+
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            counters.forEach((counter, index) => {
+                const target = parseInt(counter.getAttribute('data-count'));
+                const duration = 2500;
+                let current = 0;
+                const increment = target / (duration / 16);
+                
+                setTimeout(() => {
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.textContent = target.toLocaleString();
+                            clearInterval(timer);
+                            // Add completion animation
+                            counter.style.animation = 'pulse 0.5s ease';
+                        } else {
+                            counter.textContent = Math.floor(current).toLocaleString();
+                        }
+                    }, 16);
+                }, index * 200);
+            });
+        }
+
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.section');
+            const navLinks = document.querySelectorAll('.nav');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const indicators = document.querySelectorAll('.indicator');
+        let slideInterval;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    setTimeout(() => slide.classList.add('active'), 50);
+                }
+            });
+            indicators.forEach((indicator, i) => {
+                indicator.classList.toggle('active', i === index);
+            });
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            
+            if (currentSlideIndex >= slides.length) {
+                currentSlideIndex = 0;
+            } else if (currentSlideIndex < 0) {
+                currentSlideIndex = slides.length - 1;
+            }
+            
+            showSlide(currentSlideIndex);
+            resetSlideInterval();
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+            resetSlideInterval();
+        }
+
+        function resetSlideInterval() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(() => {
+                changeSlide(1);
+            }, 6000);
+        }
+
+        // Auto-advance slideshow
+        resetSlideInterval();
+
+        function toggleCategory(categoryId) {
+            const content = document.getElementById(categoryId);
+            const header = content.previousElementSibling;
+            const icon = header.querySelector('.fa-chevron-down');
+            
+            // Close all other categories with animation
+            document.querySelectorAll('.category-content').forEach(cat => {
+                if (cat.id !== categoryId && cat.classList.contains('active')) {
+                    cat.style.maxHeight = cat.scrollHeight + 'px';
+                    setTimeout(() => {
+                        cat.style.maxHeight = '0';
+                        cat.classList.remove('active');
+                    }, 10);
+                    const otherIcon = cat.previousElementSibling.querySelector('.fa-chevron-down');
+                    otherIcon.style.transform = 'rotate(0deg)';
+                }
+            });
+            
+            // Toggle current category with smooth animation
+            if (content.classList.contains('active')) {
+                content.style.maxHeight = '0';
+                content.classList.remove('active');
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            const overlay = item.querySelector('div');
+            if (overlay) {
+                item.addEventListener('mouseenter', () => {
+                    overlay.style.opacity = '1';
+                    overlay.style.transform = 'translateY(0)';
+                });
+                
+                item.addEventListener('mouseleave', () => {
+                    overlay.style.opacity = '0';
+                    overlay.style.transform = 'translateY(20px)';
+                });
+            }
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const messageDiv = document.getElementById('contactMsg');
+            
+            // Show loading state with animation
+            submitBtn.classList.add('loading');
+            submitBtn.style.transform = 'scale(0.98)';
+            messageDiv.className = 'form-message';
+            messageDiv.style.display = 'none';
+            
+            // Simulate form submission with realistic timing
+            setTimeout(() => {
+                submitBtn.classList.remove('loading');
+                submitBtn.style.transform = 'scale(1)';
+                messageDiv.className = 'form-message success';
+                messageDiv.textContent = 'Thank you! Your message has been sent successfully. We will get back to you within 24 hours.';
+                messageDiv.style.display = 'block';
+                messageDiv.style.animation = 'fadeInUp 0.5s ease';
+                
+                // Reset form with animation
+                const formElements = this.querySelectorAll('input, select, textarea');
+                formElements.forEach((element, index) => {
+                    setTimeout(() => {
+                        element.value = '';
+                        element.style.animation = 'fadeInUp 0.3s ease';
+                    }, index * 50);
+                });
+                
+                // Hide message after 7 seconds
+                setTimeout(() => {
+                    messageDiv.style.animation = 'fadeInUp 0.5s ease reverse';
+                    setTimeout(() => {
+                        messageDiv.style.display = 'none';
+                    }, 500);
+                }, 7000);
+            }, 2500);
+        });
+
+        document.querySelectorAll('input, select, textarea').forEach(field => {
+            field.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+                this.style.transform = 'translateY(-2px)';
+            });
+            
+            field.addEventListener('blur', function() {
+                if (!this.value) {
+                    this.parentElement.classList.remove('focused');
+                }
+                this.style.transform = 'translateY(0)';
+            });
+            
+            // Add typing animation
+            field.addEventListener('input', function() {
+                this.style.animation = 'pulse 0.3s ease';
+                setTimeout(() => {
+                    this.style.animation = '';
+                }, 300);
+            });
+        });
+
+        document.getElementById('mobileMenuToggle').addEventListener('click', function() {
+            const navLinks = document.getElementById('navLinks');
+            const icon = this.querySelector('i');
+            
+            navLinks.classList.toggle('active');
+            
+            if (navLinks.classList.contains('active')) {
+                icon.className = 'fas fa-times';
+                this.style.transform = 'rotate(90deg)';
+            } else {
+                icon.className = 'fas fa-bars';
+                this.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav').forEach(link => {
+            link.addEventListener('click', () => {
+                const navLinks = document.getElementById('navLinks');
+                const toggle = document.getElementById('mobileMenuToggle');
+                const icon = toggle.querySelector('i');
+                
+                navLinks.classList.remove('active');
+                icon.className = 'fas fa-bars';
+                toggle.style.transform = 'rotate(0deg)';
+            });
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Tab') {
+                document.body.classList.add('keyboard-navigation');
+            }
+            
+            // Add keyboard shortcuts
+            if (e.key === 'Escape') {
+                const navLinks = document.getElementById('navLinks');
+                const toggle = document.getElementById('mobileMenuToggle');
+                const icon = toggle.querySelector('i');
+                
+                navLinks.classList.remove('active');
+                icon.className = 'fas fa-bars';
+                toggle.style.transform = 'rotate(0deg)';
+            }
+        });
+
+        document.addEventListener('mousedown', function() {
+            document.body.classList.remove('keyboard-navigation');
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize first training category as open
+            setTimeout(() => toggleCategory('leadership'), 1000);
+            
+            // Add entrance animations to hero elements
+            const heroElements = document.querySelectorAll('.hero h1, .hero p, .cta');
+            heroElements.forEach((element, index) => {
+                element.style.animation = `fadeInUp 0.8s ease ${index * 0.2}s both`;
+            });
+            
+            // Initialize service icons with stagger animation
+            const serviceIcons = document.querySelectorAll('.service-icon');
+            serviceIcons.forEach((icon, index) => {
+                setTimeout(() => {
+                    icon.style.animation = 'fadeInUp 0.6s ease both';
+                }, index * 200);
+            });
+        });
+
+        window.addEventListener('load', function() {
+            // Optimize images loading
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    this.style.animation = 'fadeInUp 0.5s ease';
+                });
+            });
+        });
+    </script>
+
+        <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            let formData = new FormData(this);
+            fetch("backend/save_message.php", {
+                method: "POST",
+                body: formData
+            })
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById("formResponse").innerText = data.message;
+                if (data.status === "success") {
+                    this.reset();
+                }
+            })
+            .catch(err => {
+                document.getElementById("formResponse").innerText = "Something went wrong!";
+            });
+        });
+        </script>
+        
+</body>
+</html>
